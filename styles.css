@@ -374,3 +374,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .brand-mark span { color: transparent; }
 @keyframes brand-sheen { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 @media (prefers-reduced-motion: reduce) { .brand-mark { animation: none; } }
+
+.plate-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: clamp(40px, 9vh, 110px); text-align: center; pointer-events: none; background: linear-gradient(180deg, rgba(0,0,0,.28), transparent 45%); }
+.plate-overlay-eyebrow { font-size: 13px; font-weight: 500; letter-spacing: .34em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 14px rgba(0,0,0,.45); }
+.plate-overlay-title { font: 600 clamp(44px, 8vw, 118px)/1.02 var(--display); letter-spacing: -.04em; color: #fff; text-shadow: 0 2px 34px rgba(0,0,0,.45), 0 0 60px rgba(245,158,11,.35); }
