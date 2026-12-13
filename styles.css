@@ -384,3 +384,5 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .on-set-frame img { object-position: 50% 32%; }
 .on-set-overlay { justify-content: flex-end; padding: 0 var(--gutter) clamp(36px, 7vh, 72px); background: linear-gradient(0deg, rgba(0,0,0,.55), transparent 42%); }
 .on-set-overlay .plate-overlay-title { font-size: clamp(38px, 6.4vw, 88px); }
+.on-set-frame { height: min(94vh, 138vw); background: #000; }
+.on-set-frame img { object-fit: contain; object-position: 50% 50%; transform: none !important; }
