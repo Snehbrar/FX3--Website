@@ -1,201 +1,250 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>afilmbyjshn</title>
-<meta name="description" content="Film and video from Vancouver, Canada. Portfolio coming soon.">
+<title>afilmbyjshn · Punjabi music videos and film, Vancouver</title>
+<meta name="description" content="afilmbyjshn writes, shoots, directs and edits Punjabi music videos and film work in Vancouver, BC, from the first idea to the final cut. Watch the work and get in touch about your project.">
+<link rel="canonical" href="https://afilmbyjshn.netlify.app/">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="afilmbyjshn">
-<meta property="og:description" content="Film and video from Vancouver, Canada. Portfolio coming soon.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c3557'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23fff' stroke-width='5'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23d52b1e'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles.css">
+<meta name="color-scheme" content="dark">
+
+<!-- Social share -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="afilmbyjshn">
+<meta property="og:title" content="afilmbyjshn · Punjabi music videos and film, Vancouver">
+<meta property="og:description" content="Music videos and film shot by Jashan on the West Coast.">
+<meta property="og:url" content="https://afilmbyjshn.netlify.app/">
+<meta property="og:image" content="https://afilmbyjshn.netlify.app/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The afilmbyjshn wordmark over misty coastal mountains at dawn.">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="afilmbyjshn · Punjabi music videos and film, Vancouver">
+<meta name="twitter:description" content="Music videos and film shot by Jashan on the West Coast.">
+<meta name="twitter:image" content="https://afilmbyjshn.netlify.app/assets/img/og-image.jpg">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.classList.replace("no-js", "js");</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "afilmbyjshn",
+  "url": "https://afilmbyjshn.netlify.app/",
+  "about": {
+    "@type": "Person",
+    "name": "Jashan",
+    "description": "Shoots Punjabi music videos and film work in Vancouver, BC.",
+    "homeLocation": { "@type": "Place", "name": "Vancouver, British Columbia, Canada" }
+  }
+}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav on-dark">
-  <a class="wordmark" href="#top">afilmbyjshn</a>
-  <nav aria-label="Sections">
-    <a href="#camera">Camera</a>
-    <a href="#westcoast">West Coast</a>
-    <a href="#portfolio">Portfolio</a>
-    <a href="#contact">Contact</a>
+<header class="nav" data-nav>
+  <a class="wordmark" href="#top" aria-label="afilmbyjshn, back to top">afilmbyjshn<span class="wordmark-tag">Stories, from first frame to final cut</span></a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="#work">Portfolio</a></li>
+      <li><a href="#vancouver">West Coast</a></li>
+      <li><a class="nav-cta" href="#connect">Connect</a></li>
+    </ul>
   </nav>
 </header>
 
-<main id="top">
+<main id="main">
 
-<!-- HERO: particle flag, Coast Mountains in fog, a photographer on the ledge -->
-<section class="hero" data-nav="dark" aria-label="Intro">
-  <div class="hero-stage">
-    <canvas class="hero-gl" role="img" aria-label="A Canadian flag built from points of light floats over misty coastal mountains while a photographer on a rock ledge films it in the rain."></canvas>
-    <canvas class="hero-rain" aria-hidden="true"></canvas>
-    <div class="hero-copy">
-      <span class="pill">Film and video, Vancouver</span>
-      <h1>Stories from the West&nbsp;Coast.</h1>
-      <p class="hero-sub">Engineered by nature. Captured in light.</p>
-    </div>
-    <a class="scroll-cue" href="#camera"><span>Scroll</span><i></i></a>
-  </div>
-</section>
+  <!-- 01. Signature: a cinema lens. Scrolling opens the iris and carries you through the glass. -->
+  <section class="lens" id="top" aria-labelledby="lens-title" data-lens>
+    <div class="lens-stage">
+      <picture class="lens-plate">
+        <img src="https://images.pexels.com/photos/4485630/pexels-photo-4485630.jpeg?auto=compress&cs=tinysrgb&w=1920"
+             width="2400" height="1350" alt="Lions Gate Bridge at sunset, its lights reflected in the calm water of Burrard Inlet, Vancouver." fetchpriority="high">
+      </picture>
+      <canvas class="lens-canvas" aria-hidden="true"></canvas>
 
-<!-- THE CAMERA: real-time 3D studio -->
-<section class="studio" id="camera" data-nav="dark" aria-label="FX3, taken apart">
-  <div class="studio-stage">
-    <canvas class="studio-canvas" role="img" aria-label="Interactive 3D model of a Sony FX3 cinema camera. Scroll to separate its parts, drag to turn it."></canvas>
-    <canvas class="studio-flare" aria-hidden="true"></canvas>
-    <svg class="lead-layer" aria-hidden="true"><line class="lead" x1="0" y1="0" x2="0" y2="0"/></svg>
-    <div class="hot-layer"></div>
-
-    <header class="studio-head">
-      <h2>FX3, taken apart.</h2>
-    </header>
-    <p class="studio-hint" data-hint><span class="h-a">Scroll to separate it. Drag to turn it.</span><span class="h-b">Hover or tap a marker to inspect a part.</span></p>
-
-    <div class="hud hud-tl" aria-hidden="true">
-      <span class="hud-model">ILME-FX3</span>
-      <span>Full-frame Cinema Line</span>
-      <span>E-mount / BIONZ XR</span>
-    </div>
-    <div class="hud hud-tr" aria-hidden="true">
-      <span><b>Sep</b><em data-r="sep">000%</em></span>
-      <span><b>Az</b><em data-r="az">041&deg;</em></span>
-      <span><b>El</b><em data-r="el">+15&deg;</em></span>
-      <span><b>Fan</b><em data-r="fan">AUTO</em></span>
-      <span class="hud-rec"><i></i>Tally</span>
-    </div>
-
-    <aside class="inspector" hidden aria-live="polite">
-      <h3></h3>
-      <dl></dl>
-    </aside>
-
-    <div class="studio-controls">
-      <div class="seg" role="group" aria-label="Viewing angle">
-        <button type="button" data-view="overview" aria-pressed="true">Overview</button>
-        <button type="button" data-view="top" aria-pressed="false">Top</button>
-        <button type="button" data-view="mount" aria-pressed="false">Mount</button>
-        <button type="button" data-view="cooling" aria-pressed="false">Cooling</button>
-        <button type="button" data-view="rear" aria-pressed="false">Rear</button>
-      </div>
-      <div class="switches">
-        <button type="button" class="switch" data-toggle="tally" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Tally</button>
-        <button type="button" class="switch" data-toggle="fan" aria-pressed="true"><span class="sw" aria-hidden="true"></span>Fan</button>
-      </div>
-    </div>
-    <p class="no-gl-msg">This 3D view needs WebGL, which is turned off in this browser.</p>
-  </div>
-</section>
-
-<section class="specband" data-nav="dark" aria-label="Key specs">
-  <div class="wrap">
-    <dl class="specs">
-      <div><dt>15+</dt><dd>stops of dynamic range in S-Log3</dd></div>
-      <div><dt>4K 120p</dt><dd>10-bit 4:2:2, recorded in camera</dd></div>
-      <div><dt>409,600</dt><dd>top expanded ISO, native from 80</dd></div>
-      <div><dt>16-bit</dt><dd>RAW out over HDMI to a recorder</dd></div>
-    </dl>
-    <p class="spec-note">Specs from Sony's published FX3 figures.</p>
-  </div>
-</section>
-
-<!-- A DAY ON THE WEST COAST -->
-<section class="coast" id="westcoast" data-nav="dark" aria-label="A day on the West Coast">
-  <div class="coast-stage">
-    <canvas class="coast-gl" role="img" aria-label="Three rendered scenes: the Coast Mountains at dawn, the Stanley Park seawall at sunset, and Lions Gate Bridge in fog at night."></canvas>
-    <p class="coast-label">A day on the West Coast</p>
-    <div class="slides">
-      <article class="slide">
-        <span class="pill">Sea to Sky, 6:12 am</span>
-        <h2>Coast Mountains. Straight up from the sea.</h2>
-        <p>Carved by ice, a morning's drive from downtown.</p>
-      </article>
-      <article class="slide">
-        <span class="pill">Stanley Park seawall, 7:48 pm</span>
-        <h2>Old growth. Modern reflection.</h2>
-        <p>A temperate rainforest wrapped by the ocean.</p>
-      </article>
-      <article class="slide">
-        <span class="pill">Lions Gate Bridge, 11:40 pm</span>
-        <h2>Vancouver. Where the Pacific meets the granite.</h2>
-        <p>Suspended between steel and an ancient ocean.</p>
-      </article>
-    </div>
-    <div class="coast-progress" aria-hidden="true"><i></i><i></i><i></i></div>
-  </div>
-</section>
-
-<!-- SETTINGS PLAYGROUND -->
-<section class="play" data-nav="dark" aria-labelledby="play-title">
-  <div class="wrap">
-    <h2 id="play-title">Three dials make every shot.</h2>
-    <p class="lede">Shutter speed, aperture and ISO decide how bright the picture is and how it feels. Move them and watch Lions Gate change.</p>
-
-    <div class="play-grid">
-      <div class="preview">
-        <canvas class="play-gl" role="img" aria-label="Lions Gate Bridge at night with traffic, rendered live with your camera settings."></canvas>
-        <div class="meter" aria-hidden="true">
-          <span>&minus;3</span><div class="meter-scale"><i data-meter></i></div><span>+3</span>
-        </div>
+      <div class="lens-copy" data-lens-intro>
+        <p class="eyebrow">Jashan · Vancouver, BC</p>
+        <h1 id="lens-title">Through the lens.</h1>
+        <p class="lens-sub">Punjabi music videos and film, shot on the West&nbsp;Coast.</p>
       </div>
 
-      <div class="dials">
-        <div class="dial">
-          <div class="dial-top"><label for="sShutter">Shutter speed</label><output data-out="shutter">1/50</output></div>
-          <input id="sShutter" type="range" min="0" max="6" step="1" value="1">
-          <p data-note="shutter"></p>
+      <p class="lens-outro" data-lens-outro aria-hidden="true">Lions Gate Bridge, last light</p>
+      <a class="scroll-cue" href="#intro" data-lens-cue><span>Scroll</span><i aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+  <!-- 02. Statement -->
+  <section class="intro" id="intro" aria-label="About">
+    <div class="wrap">
+      <p class="brand-eyebrow" data-reveal>a film by</p>
+      <h2 class="brand-mark" data-reveal aria-label="afilmbyjshn">afilmby<span>jshn</span></h2>
+      <p class="statement" data-reveal>
+        We write, shoot, direct and edit, taking your project from the first idea to the final cut.
+        <span>Big production or small crew, music video or brand film, we bring the same care to every frame. Tell us what you are making, and we would love to help you bring it to life.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- 03. Portfolio -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <h2 id="work-title" class="section-title" data-reveal>Portfolio</h2>
+
+      <ul class="films" role="list">
+        <li class="film" data-reveal>
+          <a class="film-player" href="https://youtu.be/6WXqw2RY46k" data-yt="6WXqw2RY46k" data-title="Thanks Hvin Farms, Jgi Dhillon">
+            <img class="film-thumb" src="https://i.ytimg.com/vi/6WXqw2RY46k/hqdefault.jpg" data-hi="https://i.ytimg.com/vi/6WXqw2RY46k/maxresdefault.jpg"
+                 width="1280" height="720" loading="lazy" decoding="async" alt="">
+            <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="visually-hidden">Play “Thanks Hvin Farms” by Jgi Dhillon</span>
+          </a>
+          <p class="film-title">Thanks Hvin Farms <span>Jgi Dhillon</span></p>
+        </li>
+        <li class="film" data-reveal>
+          <a class="film-player" href="https://youtu.be/ybgHOJL3LNc" data-yt="ybgHOJL3LNc" data-title="2100, Datte Aala, Rajveer Sxdhu and Hamey">
+            <img class="film-thumb" src="https://i.ytimg.com/vi/ybgHOJL3LNc/hqdefault.jpg" data-hi="https://i.ytimg.com/vi/ybgHOJL3LNc/maxresdefault.jpg"
+                 width="1280" height="720" loading="lazy" decoding="async" alt="">
+            <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="visually-hidden">Play “2100” by Datte Aala, Rajveer Sxdhu and Hamey</span>
+          </a>
+          <p class="film-title">2100 <span>Datte Aala, Rajveer Sxdhu, Hamey</span></p>
+        </li>
+        <li class="film" data-reveal>
+          <a class="film-player" href="https://youtu.be/RMwLrki5YdU" data-yt="RMwLrki5YdU" data-title="WHATSAPP, Parm Sidhu">
+            <img class="film-thumb" src="https://i.ytimg.com/vi/RMwLrki5YdU/hqdefault.jpg" data-hi="https://i.ytimg.com/vi/RMwLrki5YdU/maxresdefault.jpg"
+                 width="1280" height="720" loading="lazy" decoding="async" alt="">
+            <span class="film-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="visually-hidden">Play “WHATSAPP” by Parm Sidhu</span>
+          </a>
+          <p class="film-title">WHATSAPP <span>Parm Sidhu</span></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 04. West Coast -->
+  <section class="coast" id="vancouver" aria-labelledby="coast-title">
+    <div class="wrap">
+      <h2 id="coast-title" class="section-title" data-reveal>Made on the West&nbsp;Coast.</h2>
+      <p class="section-lede" data-reveal>Mountains, ocean and city light, all within an hour of each other. Vancouver is the backdrop.</p>
+    </div>
+
+    <figure class="plate" data-plate>
+      <div class="plate-frame">
+        <picture>
+          <img src="https://images.pexels.com/photos/29240328/pexels-photo-29240328.jpeg?auto=compress&cs=tinysrgb&w=1920"
+               width="2400" height="1350" loading="lazy" decoding="async"
+               alt="Downtown Vancouver skyline at golden hour, with Harbour Centre and Canada Place across the harbour.">
+        </picture>
+      </div>
+      <figcaption><span>Vancouver Harbour</span> Golden hour</figcaption>
+    </figure>
+
+    <figure class="plate" data-plate>
+      <div class="plate-frame">
+        <picture>
+          <img src="https://images.pexels.com/photos/35601228/pexels-photo-35601228.jpeg?auto=compress&cs=tinysrgb&w=1920"
+               width="2400" height="1350" loading="lazy" decoding="async"
+               alt="Snow capped Coast Mountains above Howe Sound on the Sea to Sky corridor, British Columbia.">
+        </picture>
+      </div>
+      <figcaption><span>Sea to Sky</span> Howe Sound</figcaption>
+    </figure>
+  </section>
+
+  <!-- 05. Connect -->
+  <section class="connect" id="connect" aria-labelledby="connect-title">
+    <div class="connect-bg" aria-hidden="true">
+      <picture>
+        <img src="data:image/webp;base64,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"
+             width="2400" height="1350" loading="lazy" decoding="async" alt="">
+      </picture>
+    </div>
+
+    <div class="wrap connect-inner">
+      <header class="connect-head" data-reveal>
+        <h2 id="connect-title" class="section-title glow-title">Connect with me</h2>
+        <p class="section-lede">Music video, brand film or something else entirely. Tell me a little about it and I’ll be in touch.</p>
+        <!-- PLACEHOLDER: Jashan's direct email or Instagram. Not invented. Add it here when confirmed, for example:
+             <p class="connect-direct">Or email <a href="mailto:ADD-EMAIL-HERE">ADD-EMAIL-HERE</a></p> -->
+      </header>
+
+      <div class="form-shell" data-reveal>
+        <!-- Netlify Forms: this form is static HTML, so Netlify detects it at deploy time.
+             JavaScript only adds inline validation and an on-page success state. -->
+        <form class="connect-form" name="connect" method="POST" action="/thank-you/"
+              data-netlify="true" netlify-honeypot="bot-field" data-connect-form>
+          <input type="hidden" name="form-name" value="connect">
+
+          <p class="hp" aria-hidden="true">
+            <label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+
+          <div class="field-row">
+            <div class="field" data-field>
+              <label for="f-name">First name</label>
+              <input id="f-name" name="first-name" type="text" autocomplete="given-name" required maxlength="80" aria-describedby="f-name-err">
+              <p class="field-error" id="f-name-err" data-error></p>
+            </div>
+            <div class="field" data-field>
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="160" aria-describedby="f-email-err">
+              <p class="field-error" id="f-email-err" data-error></p>
+            </div>
+          </div>
+
+          <fieldset class="field chips" data-field aria-describedby="f-type-err">
+            <legend>Project type</legend>
+            <div class="chip-set">
+              <label class="chip"><input type="radio" name="project-type" value="Music Video" required><span>Music Video</span></label>
+              <label class="chip"><input type="radio" name="project-type" value="Commercial / Brand Film"><span>Commercial / Brand Film</span></label>
+              <label class="chip"><input type="radio" name="project-type" value="Wedding / Event Film"><span>Wedding / Event Film</span></label>
+              <label class="chip"><input type="radio" name="project-type" value="Social Media / Reels Content"><span>Social Media / Reels Content</span></label>
+              <label class="chip"><input type="radio" name="project-type" value="Photography"><span>Photography</span></label>
+              <label class="chip"><input type="radio" name="project-type" value="Other"><span>Other</span></label>
+            </div>
+            <p class="field-error" id="f-type-err" data-error></p>
+          </fieldset>
+
+          <div class="field" data-field>
+            <label for="f-msg">Tell me a little about your project</label>
+            <textarea id="f-msg" name="message" rows="5" required minlength="10" maxlength="4000"
+                      placeholder="The song or brand, rough dates, locations, anything you already have in mind." aria-describedby="f-msg-err"></textarea>
+            <p class="field-error" id="f-msg-err" data-error></p>
+          </div>
+
+          <div class="form-foot">
+            <button class="connect-btn" type="submit"><span>Connect</span></button>
+            <p class="form-status" role="status" aria-live="polite" data-status></p>
+          </div>
+        </form>
+
+        <div class="form-success" data-success hidden tabindex="-1">
+          <span class="success-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><path d="M14 24.5l6.5 6.5L34 17.5"/></svg></span>
+          <h3>Message sent.</h3>
+          <p>Thanks<span data-success-name></span>. Your project details are in, and you’ll hear back soon.</p>
         </div>
-        <div class="dial">
-          <div class="dial-top"><label for="sAperture">Aperture</label><output data-out="aperture">f/4</output></div>
-          <input id="sAperture" type="range" min="0" max="7" step="1" value="3">
-          <p data-note="aperture"></p>
-        </div>
-        <div class="dial">
-          <div class="dial-top"><label for="sIso">ISO</label><output data-out="iso">800</output></div>
-          <input id="sIso" type="range" min="0" max="7" step="1" value="3">
-          <p data-note="iso"></p>
-        </div>
-        <p class="exposure-read" data-exposure>Exposure is spot on.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- PORTFOLIO -->
-<section class="portfolio" id="portfolio" data-nav="dark" aria-labelledby="pf-title">
-  <div class="wrap">
-    <h2 id="pf-title">Portfolio</h2>
-    <p class="lede">The first films are in the edit. They'll be here soon.</p>
-    <div class="reels">
-      <div class="reel"><span class="reel-play" aria-hidden="true"></span><span class="pill reel-label">Coming soon</span></div>
-      <div class="reel"><span class="reel-play" aria-hidden="true"></span><span class="pill reel-label">Coming soon</span></div>
-      <div class="reel"><span class="reel-play" aria-hidden="true"></span><span class="pill reel-label">Coming soon</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact" data-nav="dark" aria-labelledby="ct-title">
-  <div class="wrap">
-    <h2 id="ct-title">Contact</h2>
-    <p class="lede">Bookings open soon. Check back here for how to get in touch.</p>
-    <button type="button" class="pill pill-lg" disabled>Coming soon</button>
-  </div>
-</section>
-
+  </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <span>&copy; 2026 afilmbyjshn</span>
-    <span>Vancouver, BC</span>
+  <div class="wrap foot-inner">
+    <span>© <span data-year>2026</span> afilmbyjshn</span>
+    <span>Vancouver, British Columbia</span>
+    <a href="#top">Back to top</a>
   </div>
 </footer>
 
-<script src="script.js"></script>
-<script src="cam3d.js"></script>
-<script src="scenes.js"></script>
+<script src="/lens.js" defer></script>
+<script src="/main.js" defer></script>
 </body>
 </html>
