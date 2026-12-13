@@ -121,7 +121,9 @@ a { color: inherit; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .lens-sub { max-width: 30ch; font-size: clamp(17px, 1.5vw, 21px); line-height: 1.45; color: var(--muted); text-wrap: balance; }
-.lens.has-canvas .lens-copy { top: auto; bottom: clamp(28px, 9vh, 96px); }
+.lens.has-canvas .lens-copy { top: auto; bottom: clamp(72px, 14vh, 150px); }
+.lens-copy .eyebrow { text-shadow: 0 1px 12px rgba(0,0,0,.9); }
+.lens-sub { margin-top: 6px; text-shadow: 0 1px 12px rgba(0,0,0,.85); }
 
 .lens-outro {
   position: absolute; left: var(--gutter); bottom: clamp(24px, 6vh, 56px); z-index: 2;
